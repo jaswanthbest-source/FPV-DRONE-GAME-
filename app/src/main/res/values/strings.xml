@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Jungle FPV</string>
+    <string name="title_main">JUNGLE FPV</string>
+    <string name="title_subtitle">WESTERN GHATS CANOPY COURSE</string>
+    <string name="creator_credit">created by JASWANTH KONA</string>
+    <string name="action_fly">FLY</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart_ring">LAST RING</string>
+    <string name="action_restart_course">RESTART</string>
+    <string name="action_menu">MENU</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_fly_again">FLY AGAIN</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_crashed">CRASHED</string>
+    <string name="label_finished">COURSE COMPLETE</string>
+    <string name="label_new_best">NEW BEST TIME</string>
+    <string name="label_best">BEST</string>
+    <string name="label_ring">RING</string>
+    <string name="label_speed">SPD</string>
+    <string name="label_height">ALT</string>
+    <string name="label_throttle">THR</string>
+    <string name="label_touch_sticks">Touch Sticks</string>
+    <string name="label_sound">Sound</string>
+    <string name="controls_hint">W/S Thr • A/D Yaw • Arrows Pitch/Roll • Tab Mode • V Hover • L Mood • Shift Turbo • 1-3 Rates • C Tilt • R/F Reset • P Pause • H Keys</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_reset">Reset to last ring</string>
+    <string name="cd_mute">Toggle sound</string>
+    <string name="cd_sticks">Toggle touch controls</string>
+    <string name="cd_next_ring">Arrow pointing to next checkpoint ring</string>
+</resources>

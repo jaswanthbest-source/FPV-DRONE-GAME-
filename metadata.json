@@ -1,0 +1,6 @@
+{
+  "name": "Jungle FPV",
+  "description": "Fast 3D acro FPV drone flight through an Indian tropical jungle — created by JASWANTH KONA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
